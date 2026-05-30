@@ -1,0 +1,11 @@
+# Local editor / tooling config — not part of the published site
+.claude/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+*.swp
