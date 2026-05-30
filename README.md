@@ -2,6 +2,8 @@
 
 **English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
+**🔗 Live demo: <https://liutaocode.github.io/WorkflowVisualizer/>**
+
 A single-page, **static and dependency-free** visualizer for [Claude Code](https://claude.com/claude-code) *dynamic workflows* — the deterministic JavaScript orchestration scripts that fan work out across sub-agents. It explains the primitive instruction set, plays a live animated schematic of how data flows through a workflow, and ships a **static parser** that reconstructs any workflow's structure from source — without ever executing it.
 
 > Determinism in the structure. Randomness in the leaves. A coordinator whose context stays empty by design.

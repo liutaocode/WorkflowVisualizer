@@ -2,6 +2,8 @@
 
 [English](README.md) · **简体中文** · [日本語](README.ja.md) · [한국어](README.ko.md)
 
+**🔗 在线演示：<https://liutaocode.github.io/WorkflowVisualizer/>**
+
 一个**纯静态、零依赖**的单页工具，用于可视化 [Claude Code](https://claude.com/claude-code) 的*动态工作流*——也就是把任务扇出到多个子 agent 的确定性 JavaScript 编排脚本。它讲解原语指令集，实时演示数据如何在工作流中流动，并内置一个**静态解析器**：仅从源码还原任意工作流的结构，**全程不执行任何代码**。
 
 > 确定性留在结构里，随机性关进叶子里；协调者的上下文从设计上始终保持为空。

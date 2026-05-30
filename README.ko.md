@@ -2,6 +2,8 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · **한국어**
 
+**🔗 라이브 데모: <https://liutaocode.github.io/WorkflowVisualizer/>**
+
 [Claude Code](https://claude.com/claude-code)의 *동적 워크플로* —— 작업을 여러 하위 에이전트로 팬아웃하는 결정론적 JavaScript 오케스트레이션 스크립트 —— 를 시각화하는 **정적이며 의존성 없는** 단일 페이지 도구입니다. 프리미티브 명령어 집합을 설명하고, 데이터가 워크플로를 어떻게 흐르는지 실시간으로 그리며, 소스만으로 구조를 복원하는 **정적 파서**를 제공합니다. **어떤 코드도 실행하지 않습니다.**
 
 > 결정성은 구조에, 무작위성은 잎에. 코디네이터의 컨텍스트는 설계상 항상 비어 있습니다.
